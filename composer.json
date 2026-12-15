@@ -1,0 +1,35 @@
+{
+  "name": "designmyink/craft-tattoo-stencil",
+  "description": "Offline Craft CMS 4 & 5 Twig plugin for tattoo stencil DPI sizing, Spirit/Letter/A4 thermal tiling, cylindrical limb-wrap geometry, and needle spacing floors.",
+  "type": "craft-plugin",
+  "version": "1.0.0",
+  "license": "MIT",
+  "homepage": "https://designmyink.com/tools/tattoo-stencil-maker",
+  "authors": [
+    {
+      "name": "DesignMyInk (Known By One LLC)",
+      "email": "contact@designmyink.com",
+      "homepage": "https://designmyink.com/"
+    }
+  ],
+  "require": {
+    "php": ">=8.0.2",
+    "craftcms/cms": "^4.0 || ^5.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "designmyink\\tattoostencil\\": "src/"
+    }
+  },
+  "extra": {
+    "name": "Tattoo Stencil DPI Calculator",
+    "handle": "tattoo-stencil",
+    "developer": "DesignMyInk",
+    "developerUrl": "https://designmyink.com/",
+    "documentationUrl": "https://designmyink.com/tools/tattoo-stencil-maker",
+    "changelogUrl": "https://raw.githubusercontent.com/TaroSchenker/craft-tattoo-stencil/main/CHANGELOG.md",
+    "hasCpSettings": false,
+    "hasCpSection": false,
+    "class": "designmyink\\tattoostencil\\Plugin"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "name": "Tattoo Stencil Size, DPI & Limb-Wrap Calculator",
+    "version": "1.0.0",
+    "disclaimer": "General artistic and sizing reference only \u2014 not medical or dermatological advice and not a studio quote."
+  },
+  "constants": {
+    "mmPerInch": 25.4,
+    "cmPerInch": 2.54,
+    "marginEachSideIn": 0.5,
+    "tileOverlapIn": 0.25
+  },
+  "sheets": [
+    {
+      "id": "spirit-legal",
+      "name": "Spirit Thermal Legal (8.5 x 14 in)",
+      "widthIn": 8.5,
+      "heightIn": 14.0
+    },
+    {
+      "id": "us-letter",
+      "name": "US Letter (8.5 x 11 in)",
+      "widthIn": 8.5,
+      "heightIn": 11.0
+    },
+    {
+      "id": "a4",
+      "name": "ISO A4 (8.27 x 11.69 in)",
+      "widthIn": 8.27,
+      "heightIn": 11.69
+    }
+  ],
+  "limbs": [
+    {
+      "id": "wrist",
+      "name": "Wrist",
+      "circumferenceIn": 6.5,
+      "agingFactor": 1.35
+    },
+    {
+      "id": "forearm",
+      "name": "Forearm",
+      "circumferenceIn": 10.5,
+      "agingFactor": 1.15
+    },
+    {
+      "id": "bicep",
+      "name": "Upper Arm / Bicep",
+      "circumferenceIn": 13.0,
+      "agingFactor": 1.05
+    },
+    {
+      "id": "calf",
+      "name": "Calf",
+      "circumferenceIn": 14.5,
+      "agingFactor": 1.1
+    },
+    {
+      "id": "thigh",
+      "name": "Outer Thigh",
+      "circumferenceIn": 21.0,
+      "agingFactor": 1.05
+    },
+    {
+      "id": "rib",
+      "name": "Rib Cage / Torso",
+      "circumferenceIn": 34.0,
+      "agingFactor": 1.2
+    }
+  ],
+  "needles": [
+    {
+      "id": "3RL",
+      "nominalMm": 0.3,
+      "baseMinGapMm": 1.2,
+      "useCase": "Fine line, micro botanicals"
+    },
+    {
+      "id": "5RL",
+      "nominalMm": 0.45,
+      "baseMinGapMm": 1.5,
+      "useCase": "Geometric, fine script, stipple"
+    },
+    {
+      "id": "7RL",
+      "nominalMm": 0.6,
+      "baseMinGapMm": 1.8,
+      "useCase": "All-purpose outlines"
+    },
+    {
+      "id": "9RL",
+      "nominalMm": 0.8,
+      "baseMinGapMm": 2.2,
+      "useCase": "Traditional & blackwork"
+    },
+    {
+      "id": "11RL",
+      "nominalMm": 1.0,
+      "baseMinGapMm": 2.6,
+      "useCase": "Bold traditional & irezumi"
+    },
+    {
+      "id": "14RS",
+      "nominalMm": 1.35,
+      "baseMinGapMm": 3.2,
+      "useCase": "Heavy graphic lines"
+    }
+  ],
+  "complexityTiers": [
+    {
+      "id": "minimal-linework",
+      "name": "Minimal / Linework",
+      "sqInPerHour": 8.0,
+      "minHours": 0.5
+    },
+    {
+      "id": "standard-shading",
+      "name": "Standard Shading",
+      "sqInPerHour": 4.5,
+      "minHours": 1.0
+    },
+    {
+      "id": "detailed-color",
+      "name": "Detailed Color",
+      "sqInPerHour": 2.8,
+      "minHours": 1.5
+    },
+    {
+      "id": "dense-realism-dotwork",
+      "name": "Dense Realism / Dotwork",
+      "sqInPerHour": 1.8,
+      "minHours": 2.0
+    }
+  ]
+}
